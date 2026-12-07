@@ -1,13 +1,14 @@
 # Scientific Figure Standard
 
-**Version:** 3.6 — 2026-12-05  
+**Version:** 3.7 — 2026-12-07  
 **Applies to:** data figures, maps, diagrams, and other manuscript visuals.
 
 This document owns figure specification, design, export, modification, and
-quality control. Project and run rules live only in
+quality control. Project execution and data-dictionary rules live only in
 [WORKFLOW.md](WORKFLOW.md); writing and communication rules live only in
-[WRITING.md](WRITING.md). `MUST`, `SHOULD`, and `MAY` have the meanings
-defined in WORKFLOW.md.
+[WRITING.md](WRITING.md); verification and fact-audit rules live only in
+[VERIFICATION.md](VERIFICATION.md). `MUST`, `SHOULD`, and `MAY` have the
+meanings defined in WORKFLOW.md.
 
 Journal or publisher instructions take precedence over this standard. Record
 the exception in `FIGURES.md` and apply it consistently across the manuscript.
@@ -78,6 +79,8 @@ use 8 pt.
 ### F5 — Preserve scientific meaning
 
 - Axis titles MUST include units; mark dimensionless quantities with `(–)`.
+  Variable names, units, codes, and CRS follow the data dictionary
+  (WORKFLOW.md R4); a figure MUST NOT display a variable absent from it.
 - Axis limits and scales MUST be scientifically justified. Do not truncate axes
   to exaggerate differences; use log scales only when justified and labelled.
 - Comparable panels MUST use consistent scales, spatial extent, projection,
@@ -253,7 +256,9 @@ Qualitative (justified colour only):
 - **Okabe–Ito (primary):** `#0072B2`, `#D55E00`, `#009E73`, `#CC79A7`,
   `#56B4E9`, `#E69F00`, `#F0E442`, `#000000`
 - **Paul Tol Muted (alternative):** `#332288`, `#CC6677`, `#117733`,
-  `#88CCEE`, `#44AA99`, `#999933`, `#882255`, `#AA4499`
+  `#88CCEE`, `#44AA99`, `#999933`, `#882255`, `#AA4499`, `#DDCC77`
+  (the canonical nine-colour set; sand `#DDCC77` is pale and belongs on fills
+  or large areas, never thin lines)
 
 Sequential (continuous non-negative fields): viridis family (`viridis`,
 `magma`, `plasma`, `inferno`, `cividis`) or Crameri Scientific Colour Maps.
@@ -307,7 +312,7 @@ complex figures.
 **Font / fallback:** Roboto / Not used
 **Type scheme:** panel 11 pt / title-axis 10 pt / secondary 9 pt
 **Target width:** 160 mm or journal width
-**Standard:** Toolkit 3.6 or a tagged release/commit
+**Standard:** Toolkit 3.7 or a tagged release/commit
 
 ## Register
 

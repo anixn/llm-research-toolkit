@@ -1,15 +1,16 @@
 # Scientific Writing and Communication Standard
 
-**Version:** 3.6 — 2026-12-05  
+**Version:** 3.7 — 2026-12-07  
 **Scope:** manuscripts, reports, proposals, abstracts, cover letters, reviewer
 responses, and other scientific communication in hydrology, water resources,
 climate change, earth science, and related quantitative fields.
 
 This document owns how scientific text is planned, drafted, revised, and
-checked. Project execution rules live in [WORKFLOW.md](WORKFLOW.md); novelty and
-validation rules live in [PRIOR_ART.md](PRIOR_ART.md); figure rules live in
-[FIGURES.md](FIGURES.md). `MUST`, `SHOULD`, and `MAY` have the meanings defined
-in WORKFLOW.md.
+checked. Project execution and data-dictionary rules live in
+[WORKFLOW.md](WORKFLOW.md); novelty and validation rules live in
+[PRIOR_ART.md](PRIOR_ART.md); figure rules live in [FIGURES.md](FIGURES.md);
+verification and fact-audit rules live in [VERIFICATION.md](VERIFICATION.md).
+`MUST`, `SHOULD`, and `MAY` have the meanings defined in WORKFLOW.md.
 
 Default standard: write at the intellectual level of a PhD researcher with the
 clarity of an excellent scientific communicator. Scientific sophistication MUST
@@ -56,7 +57,7 @@ Recommended editorial targets:
 
 | Metric | Preferred target | Interpretation |
 |---|---:|---|
-| Flesch Reading Ease | 25–45 | Moderately difficult scientific prose |
+| Flesch Reading Ease | 30–45 | Difficult scientific prose |
 | Flesch–Kincaid Grade | 14–18 | Advanced academic reading level |
 | Gunning Fog Index | 14–18 | Graduate-level technical writing |
 | SMOG Index | 14–18 | Advanced academic vocabulary |
@@ -72,8 +73,9 @@ These are editorial targets, not journal acceptance criteria.
   used where the procedure or result deserves emphasis.
 - Avoid conversational language, informal expressions, rhetorical exaggeration,
   excessive subordinate clauses, and repetitive sentence patterns.
-- Em dashes (`—`) MUST NOT be used. Rewrite with commas, parentheses, or a full
-  stop.
+- Em dashes (`—`) MUST NOT be used in manuscript, report, proposal, or response
+  text. Rewrite with commas, parentheses, or a full stop. The ban applies to
+  deliverable text only; it does not govern the toolkit's own documentation.
 - Colons SHOULD be used sparingly, normally only to introduce a list or a
   definition.
 - Titles MUST be plain, specific, and descriptive. Do not use coloured text,
@@ -157,6 +159,8 @@ Figure production follows [FIGURES.md](FIGURES.md).
 - Every citation MUST correspond to a verifiable reference.
 - Every in-text citation MUST appear in the reference list, and every listed
   reference MUST be cited in the text.
+- Numbers, names, DOIs, and quoted results are checked per
+  [VERIFICATION.md](VERIFICATION.md) V2 before the text is marked final.
 - If information is insufficient, the gap MUST be identified rather than filled
   with assumptions.
 - Journal, publisher, funder, and ethics requirements take precedence. Record

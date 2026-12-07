@@ -1,16 +1,17 @@
 # Prior Art, Novelty and Validation Protocol
 
-**Version:** 3.6 — 2026-12-05  
+**Version:** 3.7 — 2026-12-07  
 **Scope:** literature survey, prior-art search, gap framing, objective
 formation, novelty checking, and validation design for computational research
 in hydrology, water resources, earth science, climate change, and statistics.
 
 This document owns how a study is *justified* before it is built: what exists,
 what is missing, why the missing piece matters, and how the answer will be
-validated. Project execution rules live in [WORKFLOW.md](WORKFLOW.md); figure
-rules live in [FIGURES.md](FIGURES.md); writing and communication rules live in
-[WRITING.md](WRITING.md). `MUST`, `SHOULD`, and `MAY` have the meanings
-defined in WORKFLOW.md.
+validated. Project execution and data-dictionary rules live in
+[WORKFLOW.md](WORKFLOW.md); figure rules live in [FIGURES.md](FIGURES.md);
+writing and communication rules live in [WRITING.md](WRITING.md); verification
+rules live in [VERIFICATION.md](VERIFICATION.md). `MUST`, `SHOULD`, and `MAY`
+have the meanings defined in WORKFLOW.md.
 
 A good study rests on three defensible claims, made **in this order**:
 
@@ -28,7 +29,7 @@ designed before the first analysis run.
 ### P1 — Search systematically and record the search itself
 
 - A survey MUST cover more than one discovery channel: at least two indexed
-  databases (e.g. Scopus, Web of Science, Geof_Abstracts, CAB Abstracts),
+  databases (e.g. Scopus, Web of Science, GeoRef, CAB Abstracts),
   Google Scholar for recall, and citation tracing (backward references and
   forward citations) from seminal works.
 - Every query MUST be recorded in the register: database, full query string,
@@ -39,8 +40,8 @@ designed before the first analysis run.
 - Supplement the systematic search with at least two of:
   bibliometric or co-citation mapping, review articles and meta-analyses, AI
   discovery tools (e.g. Elicit, Research Rabbit), expert recommendations, and
-  preprint servers (e.g. ESSOAr, arXiv, Hydrology-specific lists). Tools
-  widen the net; they never replace the recorded database search.
+  preprint servers (e.g. ESS Open Archive (ESSOAr), arXiv, Hydrology-specific
+  lists). Tools widen the net; they never replace the recorded database search.
 - Before claiming a gap, check whether a review, synthesis, or registered
   protocol already answers the question. If one exists, the study must
   position itself against it.
@@ -60,6 +61,9 @@ evidence register with, at minimum:
 Phrases such as "most studies assume…", "existing research ignores…",
 "little is known about…", and "future work should…" in discussions,
 limitations, and conclusions sections are flagged verbatim.
+
+External facts and bibliographic details in the register are verified per
+[VERIFICATION.md](VERIFICATION.md) V2 tiers 3 and 4 before they shape the gap.
 
 ### P3 — State the gap as a claim with evidence and stakes
 
@@ -133,7 +137,7 @@ analysis run, covering:
 - **Failure conditions.** In advance: what result would falsify the claim or
   make it uninteresting. State it so a negative result is still a result.
 
-A computational success is never scientific validation (WORKFLOW.md R6).
+A computational success is never scientific validation (WORKFLOW.md R5).
 Validation claims MUST cite the independent evidence they rest on.
 
 ### P7 — Keep the records in their homes
@@ -156,7 +160,7 @@ Use the row for the field; combine rows when the study spans fields.
 
 | Field | Required validation practice |
 |---|---|
-| Hydrology / water resources | Split-sample testing on independent periods (Kleměs); differential split-sample when the climate is nonstationary; benchmarking against simpler models; evaluation beyond a single efficiency score (e.g. flow signatures, high/low-flow behaviour, decomposition of error into bias, variance, correlation); cross-validation across gauges for regionalisation; uncertainty from forcing, parameters, and structure |
+| Hydrology / water resources | Split-sample testing on independent periods (Klemeš); differential split-sample when the climate is nonstationary; benchmarking against simpler models; evaluation beyond a single efficiency score (e.g. flow signatures, high/low-flow behaviour, decomposition of error into bias, variance, correlation); cross-validation across gauges for regionalisation; uncertainty from forcing, parameters, and structure |
 | Earth science / remote sensing / GIS | Independent ground truth not used in training; spatially blocked cross-validation so neighbouring correlated samples do not leak; accuracy reported per class with class balance; sensitivity to resolution, scale, and thresholds; correct CRS and NoData handling (FIGURES.md F5) |
 | Climate change | Verification against out-of-sample observed periods; hindcast skill before projection; ensemble spread reported as uncertainty; clear separation of detection, attribution, and scenario-based projection; emissions scenarios described as assumptions, not predictions |
 | Statistics / ML | Metrics and hypotheses fixed before touching held-out data; effect sizes with intervals, not only p-values; correction for multiple comparisons; blocked or grouped cross-validation honouring dependence (time, space, clusters); seed and ablation sensitivity reported; no tuning on test data |
@@ -172,8 +176,8 @@ Use the row for the field; combine rows when the study spans fields.
 | Zotero (or equivalent) | Reference library shared with `06_references/` |
 | Research Rabbit | Citation and co-authorship networks around seed papers |
 | Elicit | Screening support and structured extraction tables (verify against the source) |
-| Preprint servers (ESSOAr, arXiv) | Catching near-duplicate work before it is indexed |
-| Wikenigma | Curated catalogue of documented open questions |
+| Preprint servers (ESS Open Archive (ESSOAr), arXiv) | Catching near-duplicate work before it is indexed |
+| Wikenigma | Community wiki of documented open questions |
 
 Tool output is a lead, never evidence: every claim taken from a tool is
 verified against the source and recorded per P2.
@@ -191,7 +195,7 @@ delete recorded searches or screened sources.
 
 **Project:** Project title
 **Question area:** Short topic statement
-**Standard:** Toolkit 3.6 or a tagged release/commit
+**Standard:** Toolkit 3.7 or a tagged release/commit
 **Novelty gate:** Not passed / Passed YYYY-MM-DD / Reframed YYYY-MM-DD
 
 ## Search log

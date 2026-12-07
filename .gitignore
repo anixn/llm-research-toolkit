@@ -1,0 +1,11 @@
+# Runtime and OS artefacts kept out of the toolkit and its project copies
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local scratch files
+*.tmp
+~$*
